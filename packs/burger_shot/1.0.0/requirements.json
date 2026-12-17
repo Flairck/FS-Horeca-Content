@@ -1,0 +1,192 @@
+{
+  "bbq_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "bbq_sauce",
+      "duration": 15
+    }
+  },
+  "beef_patty": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "beef",
+      "duration": 10
+    }
+  },
+  "garlic_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "garlic_sauce",
+      "duration": 15
+    }
+  },
+  "hot_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "hot_sauce",
+      "duration": 15
+    }
+  },
+  "ketchup_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "ketchup",
+      "duration": 15
+    }
+  },
+  "lettuce_leaf": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "lettuce",
+      "duration": 10
+    }
+  },
+  "mayonnaise_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "mayonnaise",
+      "duration": 15
+    }
+  },
+  "mustard_dijon_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "mustard_dijon",
+      "duration": 15
+    }
+  },
+  "pinch_of_chili_powder": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "chili_powder",
+      "duration": 10
+    }
+  },
+  "sliced_avocado": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "avocado",
+      "duration": 10
+    }
+  },
+  "sliced_bacon": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "bacon",
+      "duration": 10
+    }
+  },
+  "sliced_bell_pepper": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "bell_pepper",
+      "duration": 10
+    }
+  },
+  "sliced_cheddar": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "cheddar",
+      "duration": 10
+    }
+  },
+  "sliced_chicken": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "chicken",
+      "duration": 10
+    }
+  },
+  "sliced_cucumber": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "cucumber",
+      "duration": 10
+    }
+  },
+  "sliced_onion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "onion",
+      "duration": 10
+    }
+  },
+  "sliced_tomato": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "amount": 10,
+      "basicItem": "tomato",
+      "duration": 10
+    }
+  },
+  "avocado": {
+    "productType": "basic"
+  },
+  "bacon": {
+    "productType": "basic"
+  },
+  "bbq_sauce": {
+    "productType": "basic"
+  },
+  "beef": {
+    "productType": "basic"
+  },
+  "bell_pepper": {
+    "productType": "basic"
+  },
+  "burger_bun": {
+    "productType": "basic"
+  },
+  "cheddar": {
+    "productType": "basic"
+  },
+  "chicken": {
+    "productType": "basic"
+  },
+  "chili_powder": {
+    "productType": "basic"
+  },
+  "cucumber": {
+    "productType": "basic"
+  },
+  "garlic_sauce": {
+    "productType": "basic"
+  },
+  "hot_sauce": {
+    "productType": "basic"
+  },
+  "ketchup": {
+    "productType": "basic"
+  },
+  "lettuce": {
+    "productType": "basic"
+  },
+  "mayonnaise": {
+    "productType": "basic"
+  },
+  "mustard_dijon": {
+    "productType": "basic"
+  },
+  "onion": {
+    "productType": "basic"
+  },
+  "tomato": {
+    "productType": "basic"
+  }
+}

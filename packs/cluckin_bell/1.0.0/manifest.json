@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "packId": "cluckin_bell",
+  "name": "Cluckin' Bell",
+  "version": "1.0.0",
+  "status": "prototype",
+  "installable": false,
+  "requiresPhase": "5F.9",
+  "dependencies": [],
+  "policy": "add-only",
+  "files": {
+    "README.md": "a29d49512e8e4e854ad8049545c848e94397354c1cbf740c7307844e9d5c8267",
+    "basic.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "categories.json": "19fd6005173910ca01ffa69deb31e30fa9d7652ab69ff28555e6551103237872",
+    "final.json": "db1d5e7a26e114200575e4c6f1335a060537a9260ef27752a2c160c3352cd058",
+    "images/FSH_burger_bun_portion.png": "78fffd2321a5647a1ce95a68127e56c40e134b203da24b4b07206036127cbc80",
+    "images/FSH_cluckin_bell_bbq_burger.png": "816930707098a2c7292b5646ec33e3e5d57958c469efa9b60b66f9bf93bcc33e",
+    "images/FSH_cluckin_bell_bbq_wrap.png": "b294b38494662e38ba83906a9bca6ebdb2562155a3804bb696a0d7c4e054703c",
+    "images/FSH_cluckin_bell_classic_burger.png": "d0602c9035746df1df760fe53ce2caceb3307a8571008aa6d89dc8331751befc",
+    "images/FSH_cluckin_bell_classic_wrap.png": "0b8644ec6cfefb7c5edd924d15645981d654682b8b44d1655744ceb1232e00dd",
+    "images/FSH_cluckin_bell_deluxe_burger.png": "8a0086b4f251efd1d0b516408af3c493eaf9d35f607fb095593aa1282dad8906",
+    "images/FSH_cluckin_bell_deluxe_wrap.png": "cd49c3d6da76cacf35a67d77f5b1bdd74d85dd0dc27ba2a494cda8ce383a6f1d",
+    "images/FSH_cluckin_bell_spicy_burger.png": "5415bd0882f5964ccbc3707c533c879013226c8872362328f67c5a23c601d2aa",
+    "images/FSH_cluckin_bell_spicy_wrap.png": "c04e97652bf6d62192386a7a71f1c89b5d488ca35798c3d4f68286815391a13d",
+    "images/FSH_tortilla_portion.png": "94414306af60ad053e074930fdced4b272ae4ec7961b3ddeb21da70b07f746a8",
+    "preparation_recipes.json": "c35fe690b2bb38c9bbbf23c74959a3ea4442823bdde80a3446262ae7dcc8f06f",
+    "processed.json": "af0a749ce70a61794753742d5b3910a8f75950b91655e78937a0fdbea41ab94d",
+    "recipes.json": "bc185267189e6ff1c88cdeffdc9b5190833f89db9d72d66bd6509effa7392231",
+    "requirements.json": "248b0291a664c0ab033672a5fd17f95f8b12a5749fbf03d3f92aca28f502f2f3"
+  },
+  "counts": {
+    "basic": 0,
+    "processed": 2,
+    "final": 8,
+    "preparationRecipes": 2,
+    "productionRecipes": 8,
+    "images": 10
+  },
+  "cover": {
+    "path": "packs/cluckin_bell/cover.png",
+    "sha256": "22b945c1864edc715909435f80ae4b2b97cd119e9c5a184bf26a665533e5a4c9"
+  }
+}

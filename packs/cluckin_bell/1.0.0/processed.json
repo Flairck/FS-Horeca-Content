@@ -1,0 +1,30 @@
+{
+  "burger_bun_portion": {
+    "label": "Burger Bun Portion",
+    "weight": 50,
+    "price": 0,
+    "hunger": 0,
+    "thirst": 0,
+    "consumeAnimation": "auto",
+    "stack": true,
+    "close": true,
+    "description": "A portion of burger bun.",
+    "image": "fshoreca/FSH_burger_bun_portion.png",
+    "category": "bakery",
+    "productType": "processed"
+  },
+  "tortilla_portion": {
+    "label": "Tortilla Portion",
+    "weight": 50,
+    "price": 0,
+    "hunger": 0,
+    "thirst": 0,
+    "consumeAnimation": "auto",
+    "stack": true,
+    "close": true,
+    "description": "A portion of tortilla.",
+    "image": "fshoreca/FSH_tortilla_portion.png",
+    "category": "bakery",
+    "productType": "processed"
+  }
+}

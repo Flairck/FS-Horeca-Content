@@ -1,0 +1,146 @@
+{
+  "cluckin_bell_classic_burger": {
+    "outputItem": "cluckin_bell_classic_burger",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 3,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "sliced_cheddar": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 80,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_spicy_burger": {
+    "outputItem": "cluckin_bell_spicy_burger",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 2,
+      "lettuce_leaf": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "hot_sauce_portion": 1,
+      "pinch_of_chili_powder": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_deluxe_burger": {
+    "outputItem": "cluckin_bell_deluxe_burger",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 2,
+      "sliced_bacon": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_bbq_burger": {
+    "outputItem": "cluckin_bell_bbq_burger",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 2,
+      "sliced_bacon": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "lettuce_leaf": 1,
+      "bbq_sauce_portion": 1,
+      "sliced_tomato": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_classic_wrap": {
+    "outputItem": "cluckin_bell_classic_wrap",
+    "outputAmount": 1,
+    "ingredients": {
+      "tortilla_portion": 1,
+      "sliced_chicken": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_cucumber": 1,
+      "sliced_onion": 1,
+      "garlic_sauce_portion": 1,
+      "sliced_cheese": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_spicy_wrap": {
+    "outputItem": "cluckin_bell_spicy_wrap",
+    "outputAmount": 1,
+    "ingredients": {
+      "tortilla_portion": 1,
+      "sliced_chicken": 2,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "sliced_bell_pepper": 1,
+      "sliced_cheddar": 1,
+      "hot_sauce_portion": 1,
+      "pinch_of_chili_powder": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_bbq_wrap": {
+    "outputItem": "cluckin_bell_bbq_wrap",
+    "outputAmount": 1,
+    "ingredients": {
+      "tortilla_portion": 1,
+      "sliced_chicken": 2,
+      "sliced_bacon": 1,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "sliced_cheddar": 1,
+      "sliced_corn": 1,
+      "bbq_sauce_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "cluckin_bell_deluxe_wrap": {
+    "outputItem": "cluckin_bell_deluxe_wrap",
+    "outputAmount": 1,
+    "ingredients": {
+      "tortilla_portion": 1,
+      "sliced_chicken": 2,
+      "sliced_bacon": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_avocado": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "ranch_dressing_portion": 1
+    },
+    "hunger": 95,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  }
+}

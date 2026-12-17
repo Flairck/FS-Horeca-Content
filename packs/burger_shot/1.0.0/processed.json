@@ -1,0 +1,30 @@
+{
+  "burger_bun_portion": {
+    "label": "Burger Bun Portion",
+    "weight": 50,
+    "price": 0,
+    "hunger": 0,
+    "thirst": 0,
+    "consumeAnimation": "auto",
+    "stack": true,
+    "close": true,
+    "description": "A portion of burger bun.",
+    "image": "fshoreca/FSH_burger_bun_portion.png",
+    "category": "bakery",
+    "productType": "processed"
+  },
+  "vegetable_patty": {
+    "label": "Vegetable Patty",
+    "weight": 50,
+    "price": 0,
+    "hunger": 0,
+    "thirst": 0,
+    "consumeAnimation": "auto",
+    "stack": true,
+    "close": true,
+    "description": "A portion of vegetable burger mix.",
+    "image": "fshoreca/FSH_vegetable_patty.png",
+    "category": "vegetables",
+    "productType": "processed"
+  }
+}

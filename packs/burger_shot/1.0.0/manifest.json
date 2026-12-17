@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packId": "burger_shot",
+  "name": "Burger Shot",
+  "version": "1.0.0",
+  "status": "prototype",
+  "installable": false,
+  "requiresPhase": "5F.9",
+  "dependencies": [],
+  "policy": "add-only",
+  "files": {
+    "README.md": "99506f0b4d4cec8efcc848b17686b36046a64acf910c72cf7ef8d441f8ef3d6e",
+    "basic.json": "bbbce6469c4f404568ae6dbc1ffb4415e55a089d4bfe7477055a21a7c156ac68",
+    "categories.json": "936f80bc48fd5ecd82f69879d5df3810ab07363d9902dbd2b815a82df83563eb",
+    "final.json": "19705267c975c46546d9049ab2f2eede8ba2ef35e5fdfecae77f623fcf1ab382",
+    "images/FSH_burger_bun_portion.png": "78fffd2321a5647a1ce95a68127e56c40e134b203da24b4b07206036127cbc80",
+    "images/FSH_burger_shot_bacon_shot.png": "b0a95b8aea11cb525a556e81f42faa5ddb24569547bf03fa3b6642c400beae12",
+    "images/FSH_burger_shot_bbq_shot.png": "191778a206c16267e6e79eb7da3835bad652c48ee35e4da10f0aa589f627601c",
+    "images/FSH_burger_shot_bleeder.png": "75b7427b6c2a865146bf89cf21e4f33e63171db394e736da8afb21525153d928",
+    "images/FSH_burger_shot_chicken_shot.png": "f652ff9730624f3a86854af599129048fbae7678ab49b3b896c82dd0f8b36e13",
+    "images/FSH_burger_shot_heart_stopper.png": "b8c84073e1900ea7d721be299546ed4a21b2773c2cd6b5bc10917570cc1fea5c",
+    "images/FSH_burger_shot_meat_free.png": "a296d5e0f8951df096a1584d2842b5109776660526e13ba61dbf4a94ae1a522f",
+    "images/FSH_burger_shot_money_shot.png": "e06db73f09ee59d98d5632c78d677d705208d3be10c42790dabf2ef026c15b00",
+    "images/FSH_burger_shot_spicy_shot.png": "0cdad735ebb266420f692e12b7583aef851cc90e83890c934e6aaf55aa5e9d6d",
+    "images/FSH_vegetable_burger_mix.png": "51b243044dee32bb479013ca4ac9c18335ec48967aea1dad3828e343715a7e10",
+    "images/FSH_vegetable_patty.png": "65f30bedd9abd594bf7078e425e0036af5bc73b16770e93973c56412601873be",
+    "preparation_recipes.json": "ca81b0d45702ee18ec564f45db704c5a8379ad147108b580839ee9fb2c0c144c",
+    "processed.json": "6f96a664304b0f260e61aaacd63370174dacdbd500dfa7741ebd6cb18c0c802a",
+    "recipes.json": "1000515dc5afbe48d078857da7e18ecc68e558fcb110254d1d12130e434a31e5",
+    "requirements.json": "8b22d309a539789858dda047a9d308a8c579de5bd11c1502a97a5e8e0172c4a8"
+  },
+  "counts": {
+    "basic": 1,
+    "processed": 2,
+    "final": 8,
+    "preparationRecipes": 2,
+    "productionRecipes": 8,
+    "images": 11
+  },
+  "cover": {
+    "path": "packs/burger_shot/cover.png",
+    "sha256": "438f5d4492cb87a21035736c26cf44f586f4eb23d568055f72c8a7bd03428322"
+  }
+}

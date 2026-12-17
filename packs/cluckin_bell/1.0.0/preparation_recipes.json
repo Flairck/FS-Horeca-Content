@@ -1,0 +1,12 @@
+{
+  "burger_bun_portion": {
+    "basicItem": "burger_bun",
+    "amount": 5,
+    "duration": 10
+  },
+  "tortilla_portion": {
+    "basicItem": "tortilla",
+    "amount": 5,
+    "duration": 10
+  }
+}
