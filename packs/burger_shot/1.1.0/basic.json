@@ -1,0 +1,16 @@
+{
+  "vegetable_burger_mix": {
+    "label": "Vegetable Burger Mix",
+    "weight": 500,
+    "price": 100,
+    "hunger": 0,
+    "thirst": 0,
+    "consumeAnimation": "auto",
+    "stack": true,
+    "close": true,
+    "description": "A vegetable mix for preparing burger patties.",
+    "image": "fshoreca/FSH_vegetable_burger_mix.png",
+    "category": "vegetables",
+    "productType": "basic"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "burger_shot_bleeder": {
+    "outputItem": "burger_shot_bleeder",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "sliced_cheddar": 1,
+      "ketchup_portion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_money_shot": {
+    "outputItem": "burger_shot_money_shot",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_cheddar": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "ketchup_portion": 1,
+      "mustard_dijon_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_heart_stopper": {
+    "outputItem": "burger_shot_heart_stopper",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 3,
+      "sliced_bacon": 2,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "ketchup_portion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_meat_free": {
+    "outputItem": "burger_shot_meat_free",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "vegetable_patty": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "sliced_cucumber": 1,
+      "sliced_avocado": 1,
+      "garlic_sauce_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_bacon_shot": {
+    "outputItem": "burger_shot_bacon_shot",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_bacon": 2,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "ketchup_portion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_bbq_shot": {
+    "outputItem": "burger_shot_bbq_shot",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_bacon": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "bbq_sauce_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_spicy_shot": {
+    "outputItem": "burger_shot_spicy_shot",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "sliced_bell_pepper": 1,
+      "hot_sauce_portion": 1,
+      "pinch_of_chili_powder": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_chicken_shot": {
+    "outputItem": "burger_shot_chicken_shot",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_cheddar": 1,
+      "sliced_onion": 1,
+      "sliced_cucumber": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_garlic_melt": {
+    "outputItem": "burger_shot_garlic_melt",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_cheddar": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "sliced_cucumber": 1,
+      "garlic_sauce_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "burger_shot_avocado_chicken": {
+    "outputItem": "burger_shot_avocado_chicken",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken": 2,
+      "sliced_avocado": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_cucumber": 1,
+      "sliced_onion": 1,
+      "mustard_dijon_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  }
+}

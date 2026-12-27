@@ -15,9 +15,9 @@
     {
       "packId": "burger_shot",
       "name": "Burger Shot",
-      "version": "1.0.0",
-      "manifest": "packs/burger_shot/1.0.0/manifest.json",
-      "manifestSha256": "881662eb88b91c883fc5cefc00059fdc1d1943ac960e0fa3db6edc06ec97ce90",
+      "version": "1.1.0",
+      "manifest": "packs/burger_shot/1.1.0/manifest.json",
+      "manifestSha256": "04090dc96f37c5ddf5c8d137cc5778cf7dfd73ee21f5c74cf274c1ea0abe14ee",
       "status": "live",
       "installable": true,
       "cover": "packs/burger_shot/cover.png",

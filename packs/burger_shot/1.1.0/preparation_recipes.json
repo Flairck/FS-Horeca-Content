@@ -1,0 +1,12 @@
+{
+  "burger_bun_portion": {
+    "basicItem": "burger_bun",
+    "amount": 5,
+    "duration": 10
+  },
+  "vegetable_patty": {
+    "basicItem": "vegetable_burger_mix",
+    "amount": 10,
+    "duration": 10
+  }
+}
