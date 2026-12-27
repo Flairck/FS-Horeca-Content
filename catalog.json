@@ -6,9 +6,9 @@
       "name": "Cluckin' Bell",
       "version": "1.0.0",
       "manifest": "packs/cluckin_bell/1.0.0/manifest.json",
-      "manifestSha256": "bcb989c6254a6d03e0c798abf0c25f2cc4d577ad0889d73ba15a98802a603c6e",
-      "status": "prototype",
-      "installable": false,
+      "manifestSha256": "68b7ee840c8e167e5f4875cda4baed1390a2846a08c8f4487f80fef70b0d5d67",
+      "status": "live",
+      "installable": true,
       "cover": "packs/cluckin_bell/cover.png",
       "coverSha256": "22b945c1864edc715909435f80ae4b2b97cd119e9c5a184bf26a665533e5a4c9"
     },
@@ -17,9 +17,9 @@
       "name": "Burger Shot",
       "version": "1.0.0",
       "manifest": "packs/burger_shot/1.0.0/manifest.json",
-      "manifestSha256": "39c33244c9376a9111a8a0aaaeb7e5246d8cc6b7a769cc45229bceefa9a4d6a3",
-      "status": "prototype",
-      "installable": false,
+      "manifestSha256": "881662eb88b91c883fc5cefc00059fdc1d1943ac960e0fa3db6edc06ec97ce90",
+      "status": "live",
+      "installable": true,
       "cover": "packs/burger_shot/cover.png",
       "coverSha256": "438f5d4492cb87a21035736c26cf44f586f4eb23d568055f72c8a7bd03428322"
     }

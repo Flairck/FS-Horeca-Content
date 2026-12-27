@@ -2,7 +2,7 @@
 
 Flairck Scriptz — Chaos iz da Best
 
-Prototype for FS Horeca 5F.9. Not installable with the current resource.
+Installable content pack for FS Horeca 5F.9.4 or newer. New recipes are installed as drafts; existing local records are never overwritten.
 
 ## Added
 
