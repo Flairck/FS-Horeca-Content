@@ -1,0 +1,310 @@
+{
+  "avocado": {
+    "productType": "basic"
+  },
+  "bacon": {
+    "productType": "basic"
+  },
+  "bbq_sauce": {
+    "productType": "basic"
+  },
+  "bbq_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "bbq_sauce",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "beef": {
+    "productType": "basic"
+  },
+  "beef_patty": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "beef",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "bell_pepper": {
+    "productType": "basic"
+  },
+  "black_pepper": {
+    "productType": "basic"
+  },
+  "burger_bun": {
+    "productType": "basic"
+  },
+  "burger_bun_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "burger_bun",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "cheddar": {
+    "productType": "basic"
+  },
+  "chicken_breast": {
+    "productType": "basic"
+  },
+  "chili_powder": {
+    "productType": "basic"
+  },
+  "cod": {
+    "productType": "basic"
+  },
+  "cucumber": {
+    "productType": "basic"
+  },
+  "garlic_sauce": {
+    "productType": "basic"
+  },
+  "garlic_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "garlic_sauce",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "hot_sauce": {
+    "productType": "basic"
+  },
+  "hot_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "hot_sauce",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "ketchup": {
+    "productType": "basic"
+  },
+  "ketchup_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "ketchup",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "lemon": {
+    "productType": "basic"
+  },
+  "lettuce": {
+    "productType": "basic"
+  },
+  "lettuce_leaf": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "lettuce",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "mayonnaise": {
+    "productType": "basic"
+  },
+  "mayonnaise_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "mayonnaise",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "mozzarella": {
+    "productType": "basic"
+  },
+  "mushroom": {
+    "productType": "basic"
+  },
+  "mustard_dijon": {
+    "productType": "basic"
+  },
+  "mustard_dijon_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "mustard_dijon",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "onion": {
+    "productType": "basic"
+  },
+  "pinch_of_black_pepper": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "black_pepper",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "pinch_of_chili_powder": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "chili_powder",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "pineapple": {
+    "productType": "basic"
+  },
+  "ranch_dressing": {
+    "productType": "basic"
+  },
+  "ranch_dressing_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "ranch_dressing",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "red_cabbage": {
+    "productType": "basic"
+  },
+  "sliced_avocado": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "avocado",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_bacon": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "bacon",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_bell_pepper": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "bell_pepper",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_cheddar": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "cheddar",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_chicken_breast": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "chicken_breast",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_cod": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "cod",
+      "amount": 5,
+      "duration": 10
+    }
+  },
+  "sliced_cucumber": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "cucumber",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_lemon": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "lemon",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_mozzarella": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "mozzarella",
+      "amount": 5,
+      "duration": 10
+    }
+  },
+  "sliced_mushroom": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "mushroom",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_onion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "onion",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_pineapple": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "pineapple",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_red_cabbage": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "red_cabbage",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sliced_tomato": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "tomato",
+      "amount": 10,
+      "duration": 10
+    }
+  },
+  "sweet_chili_sauce": {
+    "productType": "basic"
+  },
+  "sweet_chili_sauce_portion": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "sweet_chili_sauce",
+      "amount": 10,
+      "duration": 15
+    }
+  },
+  "tomato": {
+    "productType": "basic"
+  },
+  "vegetable_burger_mix": {
+    "productType": "basic"
+  },
+  "vegetable_patty": {
+    "productType": "processed",
+    "preparationRecipe": {
+      "basicItem": "vegetable_burger_mix",
+      "amount": 10,
+      "duration": 10
+    }
+  }
+}

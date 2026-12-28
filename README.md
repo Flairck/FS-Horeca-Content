@@ -1,20 +1,48 @@
-# FS Horeca Content
+# Up-n-Atom — 1.0.0
 
 Flairck Scriptz — Chaos iz da Best
 
-Content pack repository for FS Horeca 5F.9.4 or newer. Upload the contents of this ZIP to the root of a separate GitHub repository. Do not copy these files over live FS Horeca data.
+An original ten-burger menu for FS Horeca, using the supplied Up-n-Atom business branding. This is a **release candidate for review**; the catalog and manifest are marked prototype / not installable until the project owner approves the validated release.
 
-## Packs
+## Changelog — 1.0.0
 
-- Cluckin' Bell 1.0.0: four burgers and four wraps.
-- Burger Shot 1.1.0: ten burgers, improved descriptions; version 1.0.0 remains available in its version folder.
+- Initial pack: 10 Final burgers and 10 disabled, global production recipes.
+- No new Basic or Processed items, preparation recipes, or categories.
+- Ten restaurant-branded 128 × 128 inventory PNGs and a 1024 × 576 pack cover.
+- All new products use the existing eating animation and burger prop, 48-hour shelf life, and retain expired items.
 
-## Installer contract
+## Contents and recipes
 
-Validate trusted catalog, manifest, hashes, schema, requirements and compatibility before any write. Hashes alone do not authenticate the publisher. Existing IDs must never be overwritten, including categories, images and preparation recipes. Reuse compatible records; block incompatible records. Preserve local customizations. Check both FS and ox_inventory. Backup and rollback all touched files; record installed version only after success. No automatic restart or uninstall. Packs are standalone and cumulative releases may skip versions.
+| Finished product | Processed ingredients | Portions | Hunger |
+|---|---|---:|---:|
+| The Atom Classic | 1× Burger Bun Portion, 1× Beef Patty, 1× Sliced Cheddar, 1× Sliced Lettuce, 1× Sliced Tomato, 1× Sliced Onion, 1× Ketchup Portion, 1× Mustard Dijon Portion | 8 | 80% |
+| Atomic Double | 1× Burger Bun Portion, 2× Beef Patty, 2× Sliced Cheddar, 1× Sliced Lettuce, 1× Sliced Tomato, 1× Sliced Onion, 1× Ketchup Portion, 1× Mayonnaise Portion | 10 | 90% |
+| Bacon Reactor | 1× Burger Bun Portion, 2× Beef Patty, 2× Sliced Bacon, 1× Sliced Cheddar, 1× Sliced Lettuce, 1× Sliced Onion, 1× Bbq Sauce Portion, 1× Mustard Dijon Portion | 10 | 90% |
+| Warp Speed | 1× Burger Bun Portion, 2× Beef Patty, 1× Sliced Cheddar, 1× Sliced Lettuce, 1× Sliced Onion, 1× Sliced Bell Pepper, 1× Hot Sauce Portion, 1× Pinch of chili powder | 9 | 85% |
+| Mushroom Moon | 1× Burger Bun Portion, 2× Beef Patty, 1× Sliced Mushroom, 1× Sliced Mozzarella, 1× Sliced Onion, 1× Sliced Lettuce, 1× Garlic Sauce Portion, 1× Pinch of black pepper | 9 | 85% |
+| Rocket Ranch | 1× Burger Bun Portion, 2× Sliced Chicken Breast, 1× Sliced Bacon, 1× Sliced Cheddar, 1× Sliced Lettuce, 1× Sliced Tomato, 1× Sliced Onion, 1× Ranch Dressing Portion | 9 | 85% |
+| Tropical Orbit | 1× Burger Bun Portion, 2× Sliced Chicken Breast, 1× Sliced Pineapple, 1× Sliced Lettuce, 1× Sliced Red Cabbage, 1× Sliced Bell Pepper, 1× Sliced Onion, 1× Sweet Chili Sauce Portion | 9 | 85% |
+| Green Galaxy | 1× Burger Bun Portion, 2× Vegetable Patty, 1× Sliced Avocado, 1× Sliced Lettuce, 1× Sliced Tomato, 1× Sliced Cucumber, 1× Sliced Red Cabbage, 1× Garlic Sauce Portion | 9 | 85% |
+| Cosmic Cod | 1× Burger Bun Portion, 2× Sliced Cod, 1× Sliced Lettuce, 1× Sliced Red Cabbage, 1× Sliced Cucumber, 1× Sliced Lemon, 1× Sliced Onion, 1× Mayonnaise Portion | 9 | 85% |
+| Supernova Stack | 1× Burger Bun Portion, 3× Beef Patty, 1× Sliced Cheddar, 1× Sliced Bacon, 1× Sliced Onion, 1× Sliced Tomato, 1× Bbq Sauce Portion, 1× Hot Sauce Portion | 10 | 90% |
 
-## Limitations
+Each recipe produces one Final item, with 0% thirst, no alcohol and no Energy Boost. Final weights follow the sum of ingredient weights and prices are 0 placeholders for owners to set later. The artwork is illustrative; it does not define recipe ingredients or quantities.
 
-FS Horeca 5F.9.4 supports the catalog and imports production recipes as drafts. Unsupported new categories require manual review; the bundled categories already exist. 22 unique inventory PNGs across the current packs (128 × 128) and two covers (1024 × 576) included. Shared bun image is identical in both packs. Existing image files must not be overwritten. Covers are illustrative and may differ from recipes. Burger Shot 1.0.0 installation and consumption were confirmed in-game by the project owner. Version 1.1.0 has been simulated against FS Horeca 5F.9.4.2; its live installation remains untested. Existing 1.0.0 installations need the upcoming update workflow. Vegetable Burger Mix price 100 and preparation durations are provisional; final prices 0 are placeholders, not free-sale recommendations. Production recipes are disabled pending review. GTA-inspired names require rights review before public distribution.
+## Requirements
 
-Source: supplied items.json and preparation_recipes.json from the supplied FS Horeca base archive. No live data or source code is included.
+- Tested against the supplied FS Horeca source version 0.4.0-5F.9.5.4 (installer contract phase 5F.9).
+- 28 existing Processed items and their preparation recipes, plus 28 Basic inputs. See requirements.json for the exact IDs and expected conversions.
+- The ingredient requirements must exist and be synchronized with ox_inventory. No dependency on an installed Burger Shot or Cluckin' Bell pack; missing ingredients must be resolved separately before installation.
+- Existing categories are reused: inventory category `burgers` resolves to recipe category `food_burgers`.
+- Existing preparation recipes, images and item definitions are retained; no overwrites or automatic repair. The current Burger Bun Portion conversion expects 10 portions per bun; if a valid local conversion differs, the installer may report Keep Existing.
+- FS HUB is optional.
+
+## Installation
+
+1. After release approval, an administrator refreshes the FS Horeca Content Pack catalog from the repository's main branch.
+2. Run the compatibility check. Resolve missing or conflicting requirements before installation; keep compatible local definitions and conversions.
+3. Use the installer only once the pack is live and installable. It adds the new products and images, and imports the recipes as drafts. Back up the live data and ox_inventory before deployment.
+4. If requested by the installer, restart ox_inventory/resource in the supported order. Review recipes, set restaurant availability and activate individually; owners set sale prices.
+5. The pack does not modify business configuration, existing recipes, or inventory definitions outside newly added entries.
+
+Live FiveM installation and consumption have not been tested; see root VALIDATION.md for the release-candidate checks. Review the supplied branding rights before public distribution.

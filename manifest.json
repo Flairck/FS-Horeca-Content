@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "packId": "upnatom",
+  "name": "Up-n-Atom",
+  "version": "1.0.0",
+  "status": "prototype",
+  "installable": false,
+  "requiresPhase": "5F.9",
+  "dependencies": [],
+  "policy": "add-only",
+  "files": {
+    "README.md": "b04ae520ed9bfbcd19eaa7b50adbd83b932422e71b6268b42dd1a83bd54f1f58",
+    "basic.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "categories.json": "936f80bc48fd5ecd82f69879d5df3810ab07363d9902dbd2b815a82df83563eb",
+    "final.json": "f3cc7a1b9e2362440cc08eedb687d245cdab7de4ec1b24eb4747739e521c09ad",
+    "images/FSH_upnatom_atom_classic.png": "faee6ba6c0e98eaccc8bcd10e933bb238a75328b17dff15721ed5373910591f5",
+    "images/FSH_upnatom_atomic_double.png": "7a03232f2c0c40e4414ba2a00febb8f0533cebc4601a18b28a06ff01ca34609a",
+    "images/FSH_upnatom_bacon_reactor.png": "5d4900ed0b170432a7c13df3ced70dda6c2283fe5a91765cb23d468220064907",
+    "images/FSH_upnatom_cosmic_cod.png": "eee31deda71871ed692c7b033bd2af58fbfbfd19843df74ffaa62e7080c73a49",
+    "images/FSH_upnatom_green_galaxy.png": "d121dac747ffaf9a264b280ed09a567c4f18a109e1a4272da9808ec03f791719",
+    "images/FSH_upnatom_mushroom_moon.png": "030ea281dce495d1eba20e4cb601d9b4cd3a8f5ddfe1618128498d073caafa87",
+    "images/FSH_upnatom_rocket_ranch.png": "3e9cb3e0df5972501c950cf4fcafd47be79c1f6bd90a141b699d7fd15ec7e927",
+    "images/FSH_upnatom_supernova_stack.png": "b1a9d677752f3df3e20c68309ddab5b9a6097828490c77e50c37704a00481844",
+    "images/FSH_upnatom_tropical_orbit.png": "65101bcd162fc98482e4cf1e900c0666421fefc3206df4d3278abbbaa245f8ea",
+    "images/FSH_upnatom_warp_speed.png": "1a4fee11bd134cd4c992fc982490d5e56b22c8d0bd7859334af0b64c2ec9041f",
+    "preparation_recipes.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "processed.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "recipes.json": "ad17cd049eccdaf2695406c3a09743f483dcb292fecac4a57cc42014b7700a15",
+    "requirements.json": "668f3df24a260d261007c283d3e30ce10730c5797939c58341744505add786ef"
+  },
+  "counts": {
+    "basic": 0,
+    "processed": 0,
+    "final": 10,
+    "preparationRecipes": 0,
+    "productionRecipes": 10,
+    "images": 10
+  },
+  "cover": {
+    "path": "packs/upnatom/cover.png",
+    "sha256": "ec1ff47c145ab0820a2e7e76f5e3061abea79be011388745d1770253b3091a60"
+  }
+}

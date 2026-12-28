@@ -22,6 +22,17 @@
       "installable": true,
       "cover": "packs/burger_shot/cover.png",
       "coverSha256": "438f5d4492cb87a21035736c26cf44f586f4eb23d568055f72c8a7bd03428322"
+    },
+    {
+      "packId": "upnatom",
+      "name": "Up-n-Atom",
+      "version": "1.0.0",
+      "manifest": "packs/upnatom/1.0.0/manifest.json",
+      "manifestSha256": "4bcd8a03a3d8ad6c426d318d257ef39a8873a1f2116db918bee2f58392e0bc01",
+      "status": "prototype",
+      "installable": false,
+      "cover": "packs/upnatom/cover.png",
+      "coverSha256": "ec1ff47c145ab0820a2e7e76f5e3061abea79be011388745d1770253b3091a60"
     }
   ]
 }

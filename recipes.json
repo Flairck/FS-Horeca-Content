@@ -1,0 +1,182 @@
+{
+  "upnatom_atom_classic": {
+    "outputItem": "upnatom_atom_classic",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 1,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "ketchup_portion": 1,
+      "mustard_dijon_portion": 1
+    },
+    "hunger": 80,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_atomic_double": {
+    "outputItem": "upnatom_atomic_double",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_cheddar": 2,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "ketchup_portion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_bacon_reactor": {
+    "outputItem": "upnatom_bacon_reactor",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_bacon": 2,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "bbq_sauce_portion": 1,
+      "mustard_dijon_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_warp_speed": {
+    "outputItem": "upnatom_warp_speed",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_onion": 1,
+      "sliced_bell_pepper": 1,
+      "hot_sauce_portion": 1,
+      "pinch_of_chili_powder": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_mushroom_moon": {
+    "outputItem": "upnatom_mushroom_moon",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 2,
+      "sliced_mushroom": 1,
+      "sliced_mozzarella": 1,
+      "sliced_onion": 1,
+      "lettuce_leaf": 1,
+      "garlic_sauce_portion": 1,
+      "pinch_of_black_pepper": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_rocket_ranch": {
+    "outputItem": "upnatom_rocket_ranch",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken_breast": 2,
+      "sliced_bacon": 1,
+      "sliced_cheddar": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_onion": 1,
+      "ranch_dressing_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_tropical_orbit": {
+    "outputItem": "upnatom_tropical_orbit",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_chicken_breast": 2,
+      "sliced_pineapple": 1,
+      "lettuce_leaf": 1,
+      "sliced_red_cabbage": 1,
+      "sliced_bell_pepper": 1,
+      "sliced_onion": 1,
+      "sweet_chili_sauce_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_green_galaxy": {
+    "outputItem": "upnatom_green_galaxy",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "vegetable_patty": 2,
+      "sliced_avocado": 1,
+      "lettuce_leaf": 1,
+      "sliced_tomato": 1,
+      "sliced_cucumber": 1,
+      "sliced_red_cabbage": 1,
+      "garlic_sauce_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_cosmic_cod": {
+    "outputItem": "upnatom_cosmic_cod",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "sliced_cod": 2,
+      "lettuce_leaf": 1,
+      "sliced_red_cabbage": 1,
+      "sliced_cucumber": 1,
+      "sliced_lemon": 1,
+      "sliced_onion": 1,
+      "mayonnaise_portion": 1
+    },
+    "hunger": 85,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  },
+  "upnatom_supernova_stack": {
+    "outputItem": "upnatom_supernova_stack",
+    "outputAmount": 1,
+    "ingredients": {
+      "burger_bun_portion": 1,
+      "beef_patty": 3,
+      "sliced_cheddar": 1,
+      "sliced_bacon": 1,
+      "sliced_onion": 1,
+      "sliced_tomato": 1,
+      "bbq_sauce_portion": 1,
+      "hot_sauce_portion": 1
+    },
+    "hunger": 90,
+    "thirst": 0,
+    "availability": "global",
+    "enabled": false
+  }
+}
