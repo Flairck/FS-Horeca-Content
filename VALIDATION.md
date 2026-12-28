@@ -120,3 +120,16 @@ Description:
 - Include branded inventory PNGs, a pack cover, global draft recipes, ingredient requirements and English installation documentation.
 - Extend the catalog without changing previous packs; validate hashes, counts, recipe constraints and add-only installer compatibility.
 - Retain prototype status until final owner approval; publish only after final release-status/hash validation.
+
+
+## Complete repository assembly — 2026-12-28
+
+- Burger Shot 1.0.0: 19 payload hashes, counts and cover verified.
+- Burger Shot 1.1.0: 21 payload hashes, counts and cover verified.
+- Cluckin' Bell 1.0.0: 18 payload hashes, counts and cover verified.
+- Up-n-Atom 1.0.0: 18 payload hashes, counts and cover verified.
+- All three catalog entries resolve to files inside the archive; all manifest and cover hashes match.
+- Every previously released pack file is byte-identical to the supplied repository snapshot.
+- Up-n-Atom promoted to live/installable; README and manifest hashes refreshed. Historical fixture results above describe the original RC, not a new runtime test.
+- No new Lua fixture or live FiveM test was executed during assembly. GitHub upload and HTTP retrieval remain to be verified.
+- Technical reference PDF describes older source 0.3.0; current source used for catalog contract review is 0.4.0-5F.9.5.4. No resource code changed.

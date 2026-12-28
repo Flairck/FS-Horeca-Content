@@ -28,9 +28,9 @@
       "name": "Up-n-Atom",
       "version": "1.0.0",
       "manifest": "packs/upnatom/1.0.0/manifest.json",
-      "manifestSha256": "4bcd8a03a3d8ad6c426d318d257ef39a8873a1f2116db918bee2f58392e0bc01",
-      "status": "prototype",
-      "installable": false,
+      "manifestSha256": "ff0055716d7b07ecfab9d13ededb0b007be3d31d37c62fa776127bdc7d68a482",
+      "status": "live",
+      "installable": true,
       "cover": "packs/upnatom/cover.png",
       "coverSha256": "ec1ff47c145ab0820a2e7e76f5e3061abea79be011388745d1770253b3091a60"
     }
